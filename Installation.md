@@ -17,3 +17,5 @@
 `git clone https://github.com/josephworks/ultimatelinux.sh`
 
 `cp ultimatelinux.sh/ /usr/bin/uls`
+
+`chmod +x /usr/bin/uls`
