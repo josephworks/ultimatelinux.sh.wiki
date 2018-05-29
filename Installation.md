@@ -12,4 +12,8 @@
 
 ## In order to install ULS, run the following:
 
+`sudo su`
+
 `git clone https://github.com/josephworks/ultimatelinux.sh`
+
+`cp ultimatelinux.sh/ /usr/bin/uls`
