@@ -1,1 +1,0 @@
-Feel Free to add a branch to support another operation system or request it in the issues tab!
