@@ -2,12 +2,12 @@
 
 ## Tested On:
 
-### Linux Mint
+Linux Mint
 
-### Ubuntu
+Ubuntu
 
-### Debian
+Debian
 
-## Works with
+## Works with:
 
-### Any operating system with Apt
+Any operating system with Apt
