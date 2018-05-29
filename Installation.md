@@ -16,6 +16,14 @@
 
 `git clone https://github.com/josephworks/ultimatelinux.sh`
 
-`cp ultimatelinux.sh/ /usr/bin/uls`
+`sudo cp ultimatelinux.sh/uls.sh /usr/bin/uls`
+
+`sudo cp ultimatelinux.sh/ulsrepeat.sh /usr/bin/ulsrepeat`
+
+`sudo cp ultimatelinux.sh/ultimatelinux.sh /usr/bin/ultimatelinux`
 
 `chmod +x /usr/bin/uls`
+
+`chmod +x /usr/bin/ulsrepeat`
+
+`chmod +x /usr/bin/ultimatelinux`
